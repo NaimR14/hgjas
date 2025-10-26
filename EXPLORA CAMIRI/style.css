@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: url("img/Fondo4.jpg") no-repeat center center fixed;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+
+.qr-box {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  text-align: center;
+  color: white;
+}
+
+.qr-placeholder {
+  width: 100px;
+  height: 100px;
+  border: 2px dashed white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5px;
+}
+
+
+.circle {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    margin: auto;
+    top: 0; bottom: 0; left: 0; right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.center {
+    position: absolute;
+    text-align: center;
+    color: white;
+}
+.center h1 {
+    font-size: 2em;
+    line-height: 1.3em;
+}
+.center .logo {
+  width: 500px;
+  height: auto;
+  display: block;
+} 
+
+
+
+
+.item {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  transform: rotate(calc(30deg * var(--i))) translate(270px) rotate(calc(-30deg * var(--i)));
+  transition: transform 0.4s ease;
+  text-align: center;
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  transition: 0.3s;
+}
+
+.item span {
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 0.8em;
+  font-weight: bold;
+  text-shadow: 1px 1px 3px #000;
+}
+
+.item:hover img {
+  transform: scale(1.15);
+  border-color: #00ffcc;
+}
+
+ 

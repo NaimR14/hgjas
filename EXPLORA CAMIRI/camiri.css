@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f4f9f9;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Encabezado */
+.header {
+  background: linear-gradient(135deg, #1e8449, #27ae60);
+  color: white;
+  text-align: center;
+  padding: 3rem 1rem;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Slider */
+.slider {
+  width: 100%;
+  overflow: hidden;
+  margin: 2rem 0;
+}
+
+.slides {
+  display: flex;
+  width: 400%;
+  animation: slide 20s infinite;
+}
+
+.slides img {
+  width: 100%;
+  object-fit: cover;
+  height: 450px;
+}
+
+@keyframes slide {
+  0%, 20% { transform: translateX(0); }
+  25%, 45% { transform: translateX(-100%); }
+  50%, 70% { transform: translateX(-200%); }
+  75%, 100% { transform: translateX(-300%); }
+}
+
+/* Contenido */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+main section {
+  margin-bottom: 2rem;
+}
+
+main h2 {
+  color: #1e8449;
+  margin-bottom: 0.5rem;
+  border-left: 5px solid #1e8449;
+  padding-left: 10px;
+}
+
+main p {
+  text-align: justify;
+  font-size: 1rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #1e8449;
+  color: white;
+  margin-top: 3rem;
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+}
